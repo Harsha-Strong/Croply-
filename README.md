@@ -1,0 +1,1 @@
+Croply is an wed applicant, where Farmers often struggle to identify crop diseases and pests in Time Due to lack of technical knowledge,and also farmers face loss due to crop diseases,Limited access to expert advice in rural areas. 
